@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Detail</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f4f6f9;
+            padding: 40px;
+        }
+
+        .container{
+            width: 70%;
+            margin: auto;
+        }
+
+        .card{
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            margin-bottom: 20px;
+        }
+
+        .section{
+            margin-top: 25px;
+        }
+
+        .status{
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #1e40af;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        a{
+            text-decoration: none;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>{{ document.title }}</h1>
+
+            <span class="status">
+                {{ document.status }}
+            </span>
+
+            <div class="section">
+
+                <h3>Content</h3>
+
+                <p>{{ document.content }}</p>
+
+            </div>
+
+            <div class="section">
+
+                <h3>Summary</h3>
+
+                <p>{{ document.summary }}</p>
+
+            </div>
+
+            <div class="section">
+
+                <h3>Keywords</h3>
+
+                <p>{{ document.keywords }}</p>
+
+            </div>
+
+            <div class="section">
+
+                <h3>Metadata</h3>
+
+                <p>Word Count: {{ document.word_count }}</p>
+
+                <p>Character Count: {{ document.character_count }}</p>
+
+                <p>Sentence Count: {{ document.sentence_count }}</p>
+
+            </div>
+
+            <br>
+
+            <a href="/">← Back to Home</a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
