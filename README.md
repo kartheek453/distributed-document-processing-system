@@ -51,7 +51,7 @@ docsystem/
 ## 1. Clone Repository
 
 ```bash
-git clone <your-github-link>
+git clone https://github.com/kartheek453/distributed-document-processing-system
 cd docsystem
 ```
 
@@ -120,14 +120,16 @@ GET /api/documents/all/
 
 ## Get Document By ID
 
-```GET /api/documents/<id>/
+```http
+GET /api/documents/<id>/
 ```
 
 ---
 
 ## Get Processing Status
 
-```GET /api/documents/<id>/status/
+```http
+GET /api/documents/<id>/status/
 ```
 
 ---
